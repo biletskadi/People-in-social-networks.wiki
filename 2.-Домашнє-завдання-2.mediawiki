@@ -30,7 +30,7 @@
 2. підтримка взаємодії з типами даних, які існують в python.
 3. буде використовуватися для збереження готового словника.
 4.робота з типом даних буде проходити через бібліотеку json.
-* mapbox - бібліотека для роботи із MapBox API
+* googlemapsapi - бібліотека для роботи із Google Maps API
 * datetime, pickle, os, googleapiclient, google_auth_oauthlib, google.auth.transport - бібліотеки, використані для роботи із Google Calendar API
 
 == Сценарій роботи команди ==
